@@ -136,10 +136,13 @@ $packages = [ordered]@{
         "junegunn.fzf",
         "burntsushi.ripgrep.msvc",
         "sharkdp.fd",
+        "ast-grep.ast-grep",
         "waterlan.dos2unix",
         "jqlang.jq",
         "mikefarah.yq",
+        "koalaman.shellcheck",
         "gyan.ffmpeg",
+        "imagemagick.imagemagick",
         "sqlite.sqlite",
         "duckdb.cli",
         "starship.starship"
